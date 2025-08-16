@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+section{
+  max-width: 500px;
+  width: full;
+  margin-inline: auto;
+}
+.section-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-align: justify;
+  padding-block: 20px;
+  font-weight:bold;
+  font-size: large;
+}
+.section-row {
+  display: flex;
+  gap: 10px;
+  justify-items: center;
+  text-align: justify;
+}
